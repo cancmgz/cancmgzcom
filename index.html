@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="tr" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Can Camgöz · Yazılım Geliştirici</title>
+  <meta name="description" content="Can Camgöz'ün kişisel web sitesi. Karmaşık arayüzler için basit ve güzel şeyler üreten bir yazılım geliştirici.">
+  <meta name="author" content="Can Camgöz">
+  <link rel="canonical" href="https://www.cancmgz.com/">
+  <meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121110" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+
+  <!-- Open Graph / sosyal paylaşım -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Can Camgöz">
+  <meta property="og:title" content="Can Camgöz · Yazılım Geliştirici">
+  <meta property="og:description" content="Karmaşık arayüzler için basit ve güzel şeyler üretiyorum.">
+  <meta property="og:url" content="https://www.cancmgz.com/">
+  <meta property="og:image" content="https://www.cancmgz.com/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@cancmgz">
+  <meta name="twitter:creator" content="@cancmgz">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Tema, ilk boyamadan önce uygulanır (yanıp sönme olmasın) -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        var l = localStorage.getItem('lang') || ((navigator.language || 'tr').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en');
+        document.documentElement.setAttribute('lang', l);
+      } catch (e) {}
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Can Camgöz",
+    "alternateName": "cancmgz",
+    "jobTitle": "Software Developer",
+    "url": "https://www.cancmgz.com/",
+    "email": "mailto:cancamgoz@icloud.com",
+    "sameAs": [
+      "https://x.com/cancmgz",
+      "https://www.linkedin.com/in/cancamgoz/",
+      "https://github.com/cancmgz",
+      "https://www.pexels.com/@cancmgz/",
+      "https://www.chess.com/member/cancmgz",
+      "https://fb.com/cancmgz"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="monogram" href="#top" aria-label="Can Camgöz, ana sayfa">
+        <span aria-hidden="true">c</span><span aria-hidden="true">c</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Ana menü">
+        <a href="#about" data-i18n="nav.about">Hakkımda</a>
+        <a href="#elsewhere" data-i18n="nav.elsewhere">Bağlantılar</a>
+        <a href="#contact" data-i18n="nav.contact">İletişim</a>
+      </nav>
+
+      <div class="header-tools">
+        <button class="tool-btn lang-btn" type="button" id="lang-toggle" aria-label="Switch to English">
+          <span data-lang-label>EN</span>
+        </button>
+        <button class="tool-btn" type="button" id="theme-toggle" aria-label="Temayı değiştir">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.7 4.7l1.6 1.6M17.7 17.7l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.7 19.3l1.6-1.6M17.7 6.3l1.6-1.6"/></svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 14.6A8.5 8.5 0 0 1 9.4 3.8a8.5 8.5 0 1 0 10.8 10.8Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero container" id="top">
+      <p class="eyebrow reveal">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span data-i18n="hero.eyebrow">Yazılım geliştirici · Türkiye</span>
+      </p>
+
+      <h1 class="hero-title reveal">
+        <span data-i18n="hero.hello">Merhaba, ben Can.</span>
+        <em data-i18n="hero.tagline">Karmaşık arayüzler için basit ve güzel şeyler yapıyorum.</em>
+      </h1>
+
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary" href="mailto:cancamgoz@icloud.com">
+          <span data-i18n="hero.cta">Bana yaz</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#elsewhere" data-i18n="hero.secondary">Beni nerede bulabilirsin?</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container" id="about" aria-labelledby="about-title">
+      <div class="section-head">
+        <span class="section-index" aria-hidden="true">01</span>
+        <h2 id="about-title" data-i18n="about.title">Hakkımda</h2>
+      </div>
+
+      <div class="about-grid">
+        <p class="lead reveal" data-i18n="about.p1">
+          Karmaşık arayüzler için basit ve güzel şeyler oluşturmak, işimle ilgili en çok keyif aldığım şey.
+          Ayrıca güzel, minimal ürünler üretmek ve yeni dünyalar keşfetmekle ilgileniyorum.
+        </p>
+        <ul class="principles reveal" aria-label="İlkeler" data-i18n-aria="about.listLabel">
+          <li>
+            <span class="principle-num" aria-hidden="true">i.</span>
+            <div>
+              <h3 data-i18n="about.k1.t">Sadelik</h3>
+              <p data-i18n="about.k1.d">Karmaşıklığı kullanıcıya değil, koda bırakmak.</p>
+            </div>
+          </li>
+          <li>
+            <span class="principle-num" aria-hidden="true">ii.</span>
+            <div>
+              <h3 data-i18n="about.k2.t">Zanaat</h3>
+              <p data-i18n="about.k2.d">Küçük detaylar, büyük farklar yaratır.</p>
+            </div>
+          </li>
+          <li>
+            <span class="principle-num" aria-hidden="true">iii.</span>
+            <div>
+              <h3 data-i18n="about.k3.t">Merak</h3>
+              <p data-i18n="about.k3.d">Yeni dünyalar keşfetmek; ekranın içinde ve dışında.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ELSEWHERE -->
+    <section class="section container" id="elsewhere" aria-labelledby="elsewhere-title">
+      <div class="section-head">
+        <span class="section-index" aria-hidden="true">02</span>
+        <h2 id="elsewhere-title" data-i18n="elsewhere.title">Bağlantılar</h2>
+        <p class="section-sub" data-i18n="elsewhere.sub">Yazdığım tweetler, çektiğim fotoğraflar ve bir satranç daveti.</p>
+      </div>
+
+      <div class="cards">
+        <!-- Chess: canlı veri -->
+        <a class="card card-chess reveal" href="https://www.chess.com/member/cancmgz" target="_blank" rel="noopener noreferrer">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 20h6M8 17h8l-1-4 2-3-2-1 1-3-3 1-1-3-1 3-3-1 1 3-2 1 2 3-1 4Z"/></svg>
+            </span>
+            <span class="card-label">Chess.com</span>
+            <svg class="icon card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </div>
+          <h3 class="card-title" data-i18n="chess.title">Benimle satranç oyna</h3>
+          <dl class="chess-stats" id="chess-stats" aria-live="polite">
+            <div><dt data-i18n="chess.rapid">Rapid</dt><dd data-stat="rapid">—</dd></div>
+            <div><dt data-i18n="chess.best">En iyi</dt><dd data-stat="best">—</dd></div>
+            <div><dt data-i18n="chess.tactics">Taktik</dt><dd data-stat="tactics">—</dd></div>
+            <div><dt data-i18n="chess.record">G / M / B</dt><dd data-stat="record">—</dd></div>
+          </dl>
+          <p class="card-meta" data-chess-meta data-i18n="chess.loading">Canlı istatistikler yükleniyor…</p>
+        </a>
+
+        <a class="card reveal" href="https://x.com/cancmgz" target="_blank" rel="noopener noreferrer">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" class="fill"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.8 3Zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5Z"/></svg>
+            </span>
+            <span class="card-label">X / Twitter</span>
+            <svg class="icon card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </div>
+          <h3 class="card-title" data-i18n="x.title">Tweetlerim</h3>
+          <p class="card-meta">@cancmgz</p>
+        </a>
+
+        <a class="card reveal" href="https://www.pexels.com/@cancmgz/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 8.5A2.5 2.5 0 0 1 6.5 6h1.7l1.3-2h5l1.3 2h1.7A2.5 2.5 0 0 1 20 8.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17.5v-9Z"/><circle cx="12" cy="13" r="3.5"/></svg>
+            </span>
+            <span class="card-label">Pexels</span>
+            <svg class="icon card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </div>
+          <h3 class="card-title" data-i18n="photos.title">Çektiğim fotoğraflar</h3>
+          <p class="card-meta">pexels.com/@cancmgz</p>
+        </a>
+
+        <a class="card reveal" href="https://www.linkedin.com/in/cancamgoz/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" class="fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.9c0-1.17-.02-2.68-1.63-2.68-1.64 0-1.89 1.28-1.89 2.6V21h-4V9.75Z"/></svg>
+            </span>
+            <span class="card-label">LinkedIn</span>
+            <svg class="icon card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </div>
+          <h3 class="card-title" data-i18n="linkedin.title">Profesyonel geçmiş</h3>
+          <p class="card-meta">in/cancamgoz</p>
+        </a>
+
+        <a class="card reveal" href="https://github.com/cancmgz" target="_blank" rel="noopener noreferrer">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" class="fill"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.58 9.58 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+            </span>
+            <span class="card-label">GitHub</span>
+            <svg class="icon card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </div>
+          <h3 class="card-title" data-i18n="github.title">Kod ve projeler</h3>
+          <p class="card-meta">github.com/cancmgz</p>
+        </a>
+
+        <a class="card reveal" href="https://fb.com/cancmgz" target="_blank" rel="noopener noreferrer">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" class="fill"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.87.25-1.46 1.5-1.46h1.55V4.47A20.6 20.6 0 0 0 14.3 4.3c-2.24 0-3.8 1.37-3.8 3.9v2.3H8v3h2.5V21h3Z"/></svg>
+            </span>
+            <span class="card-label">Facebook</span>
+            <svg class="icon card-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </div>
+          <h3 class="card-title" data-i18n="facebook.title">Facebook</h3>
+          <p class="card-meta">fb.com/cancmgz</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section container contact" id="contact" aria-labelledby="contact-title">
+      <div class="section-head">
+        <span class="section-index" aria-hidden="true">03</span>
+        <h2 id="contact-title" data-i18n="contact.title">İletişim</h2>
+      </div>
+      <p class="contact-intro reveal" data-i18n="contact.intro">Bana herhangi bir sorunuz olursa, bir e-posta uzağımdayım.</p>
+      <div class="contact-row reveal">
+        <a class="contact-email" href="mailto:cancamgoz@icloud.com">cancamgoz@icloud.com</a>
+        <button class="btn btn-ghost copy-btn" type="button" data-copy="cancamgoz@icloud.com">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A2.5 2.5 0 0 0 6.5 16H8"/></svg>
+          <span data-i18n="contact.copy">Kopyala</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Can Camgöz</p>
+      <p class="footer-note" data-i18n="footer.note">Sade tutuldu. Çerez yok, takip yok.</p>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" id="toast"></div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

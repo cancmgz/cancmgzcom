@@ -1,0 +1,12 @@
+{
+  "name": "Can Camgöz",
+  "short_name": "cancmgz",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f6f3ee",
+  "theme_color": "#f6f3ee",
+  "icons": [
+    { "src": "/assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
